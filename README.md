@@ -2,7 +2,22 @@
 
 > 单文件网页应用 · 双击即用 · 无需安装 · 无需联网
 
+## 🚀 在线使用
+
+**https://ningxingag.github.io/AI-Cost-Assistant-Pro/**
+
+点上面的链接，直接在浏览器里使用，不用下载、不用安装。
+
+---
+
 一个面向建筑工程造价场景的 AI 辅助工具：导入 CAD 图纸识别构件、按楼层逐层算量、套定额组价、生成工程量清单与造价分析，并通过 AI 完成构件核对、参数补全与清单异常审查。
+
+| | |
+|---|---|
+| **在线版** | https://ningxingag.github.io/AI-Cost-Assistant-Pro/ |
+| **源码仓库** | https://github.com/NingXingag/AI-Cost-Assistant-Pro |
+| **使用说明** | [Releases](https://github.com/NingXingag/AI-Cost-Assistant-Pro/releases) 下载 PDF |
+| **许可证** | MIT |
 
 ---
 
@@ -79,9 +94,25 @@
 
 ## 使用方法
 
-1. 下载 `AI造价助手Pro.html`
+### 方式一：在线使用（最快）
+
+打开 **https://ningxingag.github.io/AI-Cost-Assistant-Pro/**
+
+浏览器直接运行，无需下载。适合临时使用、演示、分享给别人。
+
+> 注意：在线版的数据存放在你当前浏览器的本地存储里。换电脑或清除浏览器数据后，需要重新录入，重要项目请用「备份项目 JSON」导出。
+
+### 方式二：本地使用（推荐长期使用）
+
+1. 下载 `AI造价助手Pro.html`（仓库根目录，或用下面的直链）
 2. 双击用浏览器打开（推荐 Chrome / Edge）
 3. 完成
+
+```
+https://github.com/NingXingag/AI-Cost-Assistant-Pro/raw/main/AI%E9%80%A0%E4%BB%B7%E5%8A%A9%E6%89%8BPro.html
+```
+
+本地版的好处：文件在你手上，不依赖网络，也不受 GitHub Pages 服务影响。
 
 不需要服务器、不需要安装任何东西。
 
